@@ -5,6 +5,7 @@ import { ConconLogo } from "@/components/concon-logo"
 import { CracLearningLogo } from "@/components/crac-learning-logo"
 import { BsidesAgraLogo } from "@/components/bsides-agra-logo"
 import { BsidesVadodaraLogo } from "@/components/bsides-vadodara-logo"
+import { BsidesAhmedabadLogo } from "@/components/bsides-ahmedabad-logo"
 import { UstLogo } from "@/components/ust-logo"
 import { MiniorangeLogo } from "@/components/miniorange-logo"
 import Link from "next/link"
@@ -113,6 +114,11 @@ export const PartnersSection: React.FC = () => {
           <Link href="https://miniorange.com/" legacyBehavior>
             <a target="_blank" rel="noopener noreferrer">
               <MiniorangeLogo width={160} height={80} className="w-[160px] h-[80px] sm:w-[200px] sm:h-[100px]" />
+            </a>
+          </Link>
+          <Link href="https://bsidesahmedabad.in/" legacyBehavior>
+            <a target="_blank" rel="noopener noreferrer">
+              <BsidesAhmedabadLogo width={160} height={80} className="w-[160px] h-[80px] sm:w-[200px] sm:h-[100px]" />
             </a>
           </Link>
         </div>

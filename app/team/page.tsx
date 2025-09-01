@@ -9,6 +9,7 @@ import { motion } from "framer-motion"
 import { useState } from "react"
 import { useTheme } from "next-themes"
 import { BsidesVadodaraLogo } from "@/components/bsides-vadodara-logo"
+import { BsidesAhmedabadLogo } from "@/components/bsides-ahmedabad-logo"
 import { MiniorangeLogo } from "@/components/miniorange-logo"
 import { UstLogo } from "@/components/ust-logo"
 
@@ -198,6 +199,12 @@ const partners: Partner[] = [
     logo: "/UST-dark.png",
     url: "https://www.ust.com/",
   },
+  {
+    name: "BSides Ahmedabad",
+    type: "Partner",
+    logo: "/bsides-ahmedabad-dark.png",
+    url: "https://bsidesahmedabad.in/",
+  },
 ]
 
 // Team member card component
@@ -260,6 +267,9 @@ function PartnerCard({ partner, index }: { partner: Partner; index: number }) {
     }
     if (partner.name === "UST") {
       return resolvedTheme === "dark" ? "/UST-light.png" : "/UST-dark.png"
+    }
+    if (partner.name === "BSides Ahmedabad") {
+      return resolvedTheme === "dark" ? "/bsides-ahmedabad-light.png" : "/bsides-ahmedabad-dark.png"
     }
     return partner.logo || "/placeholder.svg"
   }
